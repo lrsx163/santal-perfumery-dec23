@@ -7,7 +7,8 @@
 A concise DIY fragrance formula inspired by Santal 33: top, heart and base
 notes in grams (7.20 g concentrate), diluted to a 20% eau de parfum with
 28.80 g perfumer's alcohol, with mixing, maceration and patch-test steps.
-`main.py` writes the formula to `/output/entry.txt`.
+`main.py` writes the formula to `/output/entry.txt`. Sandalwood materials
+make up exactly one third of the concentrate, a nod to the "33" in the name.
 
 ## Run it
 
